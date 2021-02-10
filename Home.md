@@ -19,9 +19,8 @@ Ensuite pour compiler notre code et afficher le résultat dans une image, on ex�
 
 Voici le résultat en image, de notre graphique :
 
-![](https://www.evernote.com/shard/s435/res/2aa75e71-6459-4485-8e3d-217a8f93277e)
 
-
+![processus](https://www.evernote.com/shard/s435/res/2aa75e71-6459-4485-8e3d-217a8f93277e)
 
 ## Script bash
 
@@ -110,7 +109,7 @@ Voici un exemple des proportions} de taille des processus donné sur un poste de
 On remarque que les processus les plus gourmands en mémoire} sont ceux de firefox} (navigateur Web) et de l'affichage du bureau (Xorg}) mais aussi de l'environnement} de bureau} (cinnamon}).
 
 
-![](https://www.evernote.com/shard/s435/res/ba80be19-65a2-4eeb-ae39-404c27a5e8d8)
+![last Processus](https://www.evernote.com/shard/s435/res/ba80be19-65a2-4eeb-ae39-404c27a5e8d8)
 
   
 Le graphique entier} est beaucoup trop} grand} pour être affiché sur ce compte rendu car ses résolutions peuvent dépassées les 20 000} * 2000} en fonction de la taille} des processus}.
